@@ -1,0 +1,16 @@
+{
+  "name": "OceanLink Maritime",
+  "dataColors": [
+    "#007F83",
+    "#102C40",
+    "#E9A44A",
+    "#527D95",
+    "#2D8A66",
+    "#C14E56",
+    "#8B9DC3",
+    "#A7C9CB"
+  ],
+  "background": "#F3F7FA",
+  "foreground": "#183449",
+  "tableAccent": "#007F83"
+}
